@@ -1,0 +1,7 @@
+instance,graine,tentatives,succes,taux
+cours_3,101,300,196,0.653333
+cours_3,202,300,198,0.660000
+cours_3,303,300,201,0.670000
+impossible_3,101,300,0,0.000000
+impossible_3,202,300,0,0.000000
+impossible_3,303,300,0,0.000000

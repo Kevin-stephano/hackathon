@@ -1,0 +1,10 @@
+reglage,critere,temperature,graine,tentatives,succes,taux
+uniforme,uniforme,uniforme,101,300,248,0.826667
+uniforme,uniforme,uniforme,202,300,258,0.860000
+uniforme,uniforme,uniforme,303,300,245,0.816667
+glouton_valeur,valeur,0.0,101,300,0,0.000000
+glouton_valeur,valeur,0.0,202,300,0,0.000000
+glouton_valeur,valeur,0.0,303,300,0,0.000000
+glouton_densite,densite,0.0,101,300,300,1.000000
+glouton_densite,densite,0.0,202,300,300,1.000000
+glouton_densite,densite,0.0,303,300,300,1.000000

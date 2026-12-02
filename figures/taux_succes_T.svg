@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640">
+<rect width="100%" height="100%" fill="white"/>
+<text x="85" y="32" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="20" fill="#1f2a24">compromis_10 : taux de succès en fonction de T</text>
+<line x1="85" y1="490.0" x2="960" y2="490.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="73" y="494.0" text-anchor="end" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="12" fill="#5b6b62">0</text>
+<line x1="80" y1="490.0" x2="85" y2="490.0" stroke="#1f2a24" stroke-width="1"/>
+<line x1="85" y1="416.7" x2="960" y2="416.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="73" y="420.7" text-anchor="end" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="12" fill="#5b6b62">10</text>
+<line x1="80" y1="416.7" x2="85" y2="416.7" stroke="#1f2a24" stroke-width="1"/>
+<line x1="85" y1="343.3" x2="960" y2="343.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="73" y="347.3" text-anchor="end" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="12" fill="#5b6b62">20</text>
+<line x1="80" y1="343.3" x2="85" y2="343.3" stroke="#1f2a24" stroke-width="1"/>
+<line x1="85" y1="270.0" x2="960" y2="270.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="73" y="274.0" text-anchor="end" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="12" fill="#5b6b62">30</text>
+<line x1="80" y1="270.0" x2="85" y2="270.0" stroke="#1f2a24" stroke-width="1"/>
+<line x1="85" y1="196.7" x2="960" y2="196.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="73" y="200.7" text-anchor="end" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="12" fill="#5b6b62">40</text>
+<line x1="80" y1="196.7" x2="85" y2="196.7" stroke="#1f2a24" stroke-width="1"/>
+<line x1="85" y1="123.3" x2="960" y2="123.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="73" y="127.3" text-anchor="end" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="12" fill="#5b6b62">50</text>
+<line x1="80" y1="123.3" x2="85" y2="123.3" stroke="#1f2a24" stroke-width="1"/>
+<line x1="85.0" y1="490" x2="85.0" y2="496" stroke="#1f2a24" stroke-width="1"/>
+<text x="85.0" y="514" text-anchor="middle" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="12" fill="#1f2a24">0</text>
+<text x="85.0" y="532" text-anchor="middle" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="12" fill="#5b6b62">(glouton)</text>
+<line x1="359.7" y1="490" x2="359.7" y2="496" stroke="#1f2a24" stroke-width="1"/>
+<text x="359.7" y="514" text-anchor="middle" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="12" fill="#1f2a24">0,05</text>
+<line x1="510.1" y1="490" x2="510.1" y2="496" stroke="#1f2a24" stroke-width="1"/>
+<text x="510.1" y="514" text-anchor="middle" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="12" fill="#1f2a24">0,15</text>
+<line x1="611.5" y1="490" x2="611.5" y2="496" stroke="#1f2a24" stroke-width="1"/>
+<text x="611.5" y="514" text-anchor="middle" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="12" fill="#1f2a24">0,30</text>
+<line x1="738.5" y1="490" x2="738.5" y2="496" stroke="#1f2a24" stroke-width="1"/>
+<text x="738.5" y="514" text-anchor="middle" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="12" fill="#1f2a24">0,70</text>
+<line x1="898.1" y1="490" x2="898.1" y2="496" stroke="#1f2a24" stroke-width="1"/>
+<text x="898.1" y="514" text-anchor="middle" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="12" fill="#1f2a24">2</text>
+<line x1="85" y1="474.5" x2="960" y2="474.5" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<polyline points="147.2,490.0 152.8,490.0 158.9,489.9 165.3,489.7 172.2,489.3 179.5,488.5 187.2,487.1 195.4,484.5 204.0,480.4 213.0,474.2 222.5,465.3 232.4,453.5 242.7,438.3 253.4,420.0 264.5,398.8 276.0,375.2 287.8,349.9 299.9,323.8 312.4,297.5 325.2,271.7 338.3,246.9 351.6,223.5 365.2,201.6 379.0,181.5 393.1,163.0 407.4,146.3 421.8,131.2 436.4,117.6 451.2,105.5 466.1,95.0 481.1,86.1 496.3,79.4 511.6,75.4 527.0,75.1 542.5,79.5 558.0,89.8 573.6,106.5 589.4,129.5 605.1,157.9 620.9,189.9 636.8,223.4 652.7,256.5 668.7,287.5 684.7,315.5 700.7,340.0 716.8,361.1 732.9,378.8 749.0,393.6 765.2,405.9 781.3,416.1 797.5,424.5 813.7,431.5 829.9,437.3 846.1,442.2 862.4,446.3 878.6,449.7 894.9,452.6 911.2,455.1 927.4,457.2 943.7,459.0 960.0,460.5" fill="none" stroke="#2a6fdb" stroke-opacity="0.55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="85.0" cy="490.0" r="5.5" fill="#2a6fdb" stroke="white" stroke-width="1.5"/>
+<circle cx="359.7" cy="212.1" r="5.5" fill="#2a6fdb" stroke="white" stroke-width="1.5"/>
+<circle cx="510.1" cy="80.1" r="5.5" fill="#2a6fdb" stroke="white" stroke-width="1.5"/>
+<circle cx="611.5" cy="172.2" r="5.5" fill="#2a6fdb" stroke="white" stroke-width="1.5"/>
+<circle cx="738.5" cy="391.4" r="5.5" fill="#2a6fdb" stroke="white" stroke-width="1.5"/>
+<circle cx="898.1" cy="455.8" r="5.5" fill="#2a6fdb" stroke="white" stroke-width="1.5"/>
+<text x="522.1" y="48.1" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="13" fill="#1f2a24">meilleur : T = 0,15</text>
+<text x="522.1" y="64.1" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="13" fill="#1f2a24">55,9 %</text>
+<line x1="85" y1="50" x2="85" y2="490" stroke="#1f2a24" stroke-width="1.5"/>
+<line x1="85" y1="490" x2="960" y2="490" stroke="#1f2a24" stroke-width="1.5"/>
+<text x="522.5" y="550" text-anchor="middle" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="14" fill="#1f2a24">Température T (échelle logarithmique, densités normalisées)</text>
+<text x="28" y="270.0" transform="rotate(-90 28 270.0)" text-anchor="middle" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="14" fill="#1f2a24">Taux de succès (%)</text>
+<line x1="100" y1="600" x2="140" y2="600" stroke="#2a6fdb" stroke-opacity="0.55" stroke-width="2"/>
+<text x="150" y="604" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="13" fill="#1f2a24">probabilité exacte</text>
+<circle cx="370" cy="600" r="5.5" fill="#2a6fdb" stroke="white" stroke-width="1.5"/>
+<text x="385" y="604" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="13" fill="#1f2a24">mesuré (3 graines × 300 tentatives)</text>
+<line x1="710" y1="600" x2="750" y2="600" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="760" y="604" font-family="DejaVu Sans, Calibri, Segoe UI, sans-serif" font-size="13" fill="#1f2a24">référence uniforme (mesurée)</text>
+</svg>

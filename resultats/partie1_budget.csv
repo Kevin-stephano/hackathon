@@ -1,0 +1,7 @@
+instance,graine,budget,reponse,essais_utilises,temoins,poids,valeur
+cours_3,101,100,OUI,1,C+B,6,10
+cours_3,202,100,OUI,1,B+C,6,10
+cours_3,303,100,OUI,3,C+B,6,10
+impossible_3,101,100,INCONNU,100,-,0,0
+impossible_3,202,100,INCONNU,100,-,0,0
+impossible_3,303,100,INCONNU,100,-,0,0
