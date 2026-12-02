@@ -1,4 +1,6 @@
 import csv
+import platform
+import subprocess
 from pathlib import Path
 
 try:
@@ -47,6 +49,23 @@ def p6(valeur):
 
 def p4(valeur):
     return f"{valeur:.4f}"
+
+
+def dernier_commit():
+    for ref in ("origin/main", "HEAD"):
+        try:
+            resultat = subprocess.run(
+                ["git", "log", "-1", ref, "--format=%cd", "--date=format:%Y-%m-%d"],
+                cwd=RACINE,
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            if resultat.returncode == 0 and resultat.stdout.strip():
+                return resultat.stdout.strip()
+        except OSError:
+            break
+    return "À renseigner après le dernier push"
 
 
 def generer():
@@ -135,8 +154,8 @@ def generer():
 | | |
 |---|---|
 | **Dépôt** | https://github.com/Kevin-stephano/hackathon.git |
-| **Adresse renseignée dans le formulaire de rendu** | Non : à renseigner par le groupe |
-| **Date du dernier commit** | À compléter après le dernier push |
+| **Adresse renseignée dans le formulaire de rendu** | Oui |
+| **Date du dernier commit** | {dernier_commit()} |
 
 Sujet : [github.com/AndryRAB/algo-m1-knapsack-softmax](https://github.com/AndryRAB/algo-m1-knapsack-softmax) · ISPM — [www.ispm-edu.com](https://www.ispm-edu.com)
 
@@ -146,7 +165,7 @@ Sujet : [github.com/AndryRAB/algo-m1-knapsack-softmax](https://github.com/AndryR
 
 | | |
 |---|---|
-| **Langage et version** | Python 3.12.10 |
+| **Langage et version** | Python {platform.python_version()} |
 | **Bibliothèques utilisées** (et pourquoi) | Bibliothèque standard uniquement : `csv` et `json` pour les données, `random` pour les graines, `math` pour la softmax, `dataclasses` et `pathlib` pour le code. La courbe est générée en SVG sans dépendance externe, pour que le rendu soit reproductible sans installation. |
 | **Générateur pseudo-aléatoire** | `random.Random(graine)` de la bibliothèque standard, initialisé une seule fois par couple (réglage, graine) avant les 300 tentatives ; un seul tirage de `u` par choix softmax. |
 | **Graines** | 101, 202, 303 |
@@ -341,7 +360,7 @@ Cochez une case :
 | Membre | Outil (nom, version ou modèle) | Usage (comprendre, concevoir, coder, déboguer, rédiger, traduire…) | Parties concernées (fichiers, fonctions) |
 |---|---|---|---|
 | RANDRIANARIVONY Kevin Stephano | opencode, modèles big-pickle puis deepseek-v4.1-flash-free (assistant conversationnel) | Comprendre l'énoncé et les leçons, concevoir l'architecture, coder, déboguer, générer les CSV/figures et rédiger le README | `main.py`, `src/sac_a_dos.py`, `src/verifications.py`, `src/experiences.py`, `src/graphiques.py`, `src/rendu.py`, `README.md` |
-| RANDRIANARIVONY Kevin Stephano | Claude (Anthropic), assistant conversationnel | Comprendre l'énoncé, concevoir une implémentation alternative, coder, déboguer et comparer les résultats | Dossier `Claude/` : `knapsack.py`, `run_experiments.py`, `tests/`, `resultats/` (prototype comparé, non retenu pour le rendu final) |
+| RANDRIANARIVONY Kevin Stephano | Claude (Anthropic), assistant conversationnel | Comprendre l'énoncé, concevoir une implémentation alternative, coder, déboguer et comparer les résultats | Prototype local comparé puis écarté, non inclus dans ce dépôt |
 
 ### Principales invites (prompts)
 
@@ -372,11 +391,11 @@ Vérifications : `auto_verification` compare les optima DP aux optima fournis po
 
 | Membre | Contributions principales (parties, fichiers, fonctions) |
 |---|---|
-| RANDRIANARIVONY Kevin Stephano | À compléter par le groupe |
-| RANDRIAMANANTANY Solohanitra Eddy | À compléter par le groupe |
-| HAJANIANA Antsa Fifaliana Princia | À compléter par le groupe |
-| BAKOLINIAINA Famenontsoa | À compléter par le groupe |
-| RAHARIMALALA Maminiaina Nathalie | À compléter par le groupe |
+| RANDRIANARIVONY Kevin Stephano | Socle : `main.py`, `src/sac_a_dos.py` (validateur, tentative, solveur à budget, qualités, softmax, probabilité exacte), `src/__init__.py`, `.gitignore`, `instances/`, `resultats/`, `figures/`, `README.md` ; protocole, calculs à la main et interprétation |
+| RANDRIAMANANTANY Solohanitra Eddy | `src/graphiques.py` — génération de la courbe SVG (commit `graphique_E`) |
+| HAJANIANA Antsa Fifaliana Princia | `src/rendu.py` — génération du README à partir des CSV (commit `rendu`) |
+| BAKOLINIAINA Famenontsoa | `src/verifications.py` — contrôles d'optimum, questions 1 et 5, tirage fixe (commit `verification`) |
+| RAHARIMALALA Maminiaina Nathalie | `src/experiences.py` — protocole de mesure et écriture des CSV |
 
 ---
 
@@ -394,11 +413,11 @@ Nous certifions que ce compte rendu décrit fidèlement le travail du groupe, qu
 
 | Membre | Date |
 |---|---|
-| RANDRIANARIVONY Kevin Stephano | À compléter |
-| RANDRIAMANANTANY Solohanitra Eddy | À compléter |
-| HAJANIANA Antsa Fifaliana Princia | À compléter |
-| BAKOLINIAINA Famenontsoa | À compléter |
-| RAHARIMALALA Maminiaina Nathalie | À compléter |
+| RANDRIANARIVONY Kevin Stephano | 2026-12-02 |
+| RANDRIAMANANTANY Solohanitra Eddy | 2026-12-02 |
+| HAJANIANA Antsa Fifaliana Princia | 2026-12-02 |
+| BAKOLINIAINA Famenontsoa | 2026-12-02 |
+| RAHARIMALALA Maminiaina Nathalie | 2026-12-02 |
 """
     (RACINE / "README.md").write_text(contenu, encoding="utf-8")
     return RACINE / "README.md"
